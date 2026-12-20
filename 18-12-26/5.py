@@ -1,0 +1,17 @@
+i=0
+j=0
+z=0
+k=2
+l=[1,1,0,1,0,1,1,0,0,1,1]
+mx=0
+while(j<len(l)):
+    if(l[j]==0):
+        z+=1
+    elif(z>k):
+        if(l[i]==0):
+            z-=1
+        i+=1
+    elif(z<=k):
+        mx=max(mx,j-i+1)
+    j+=1
+print(mx)
