@@ -1,0 +1,14 @@
+l=[5,6,6,7,7,6,7,5]
+i=0
+j=0
+t=[]
+mx=0
+while(j<len(l)):
+    t.append(l[j])
+    if(len(set(t))>2):
+        t.pop(0)
+        i+=1
+    if(len(set(t))==2):
+        mx=max(mx,j-i+1)
+    j+=1
+print(mx)
