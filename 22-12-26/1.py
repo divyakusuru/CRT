@@ -1,0 +1,16 @@
+l=[4,1,2,4,3,6,5,7,6]
+i=0
+j=len(l)-1
+lmax=l[i]
+rmax=l[j]
+w=0
+while(i<j):
+    if(l[i]<=l[j]):
+        i+=1
+        lmax=max(lmax,l[i])
+        w+=(lmax-l[i])
+    else:
+        j-=1
+        rmax=max(rmax,l[j])
+        w+=(rmax-l[j])
+print(w)
